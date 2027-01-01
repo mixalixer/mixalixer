@@ -1,16 +1,13 @@
-## Hi there 👋
+![mixalixer](banner.jpg)
 
-<!--
-**mixalixer/mixalixer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Делаю маленькие программы для Windows: про музыку, звук и рабочий стол.
 
-Here are some ideas to get you started:
+| [Volna](https://github.com/mixalixer/volna-updates) | [Shush!](https://github.com/mixalixer/shush-updates) |
+|---|---|
+| [![Volna](volna.jpg)](https://github.com/mixalixer/volna-updates) | [![Shush!](shush.jpg)](https://github.com/mixalixer/shush-updates) |
+| Музыка из SoundCloud в своём окне: «Моя волна», лента, любимое, мини-плеер | Сама убавляет музыку во время голосовых и созвонов |
+| **[Скачать](https://github.com/mixalixer/volna-updates/raw/main/Volna.zip)** | **[Скачать](https://github.com/mixalixer/shush-updates/raw/main/Shush-Setup.exe)** |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Ещё в работе:** живые обои с текстом песни и пульт для музыки в Telegram.
+
+<sub>I make small Windows apps for music, sound and the desktop.</sub>
